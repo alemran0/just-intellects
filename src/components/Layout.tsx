@@ -271,12 +271,20 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
             </div>
           </div>
 
-          <div className="mt-10 flex flex-col items-start justify-between gap-2 border-t border-slate-100 pt-6 text-xs text-slate-500 sm:flex-row sm:items-center">
-            <p>
-              Jashore-7408, Khulna Division, Bangladesh · Established January 25, 2007 · Monument:{" "}
-              <span className="text-slate-700">Odommo &apos;71</span>
-            </p>
-            <p>
+          <div className="mt-10 flex flex-col items-start justify-between gap-3 border-t border-slate-100 pt-6 text-xs text-slate-500 sm:flex-row sm:items-center">
+            <div className="space-y-1">
+              <p>
+                Jashore-7408, Khulna Division, Bangladesh · Established January 25, 2007 · Monument:{" "}
+                <span className="text-slate-700">Odommo &apos;71</span>
+              </p>
+              <p className="text-slate-600">
+                Developed by{" "}
+                <span className="font-bold tracking-wide text-[#06468F]">MALEK AHMED</span>
+                {" & "}
+                <span className="font-bold tracking-wide text-[#06468F]">AL EMRAN</span>
+              </p>
+            </div>
+            <p className="shrink-0">
               Data sourced from public <code className="text-[11px]">api.v2.just.edu.bd</code> &amp;{" "}
               <code className="text-[11px]">OpenAlex</code> (I923003605).
             </p>

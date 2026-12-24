@@ -33,6 +33,11 @@ npm run build
 
 All data is fetched strictly from public endpoints (`https://api.v2.just.edu.bd/api` and `https://api.openalex.org/institutions/I923003605`). Personal fields (fingerprints, signatures, private home addresses) are explicitly excluded during scraping (`scripts/scrape_just.py`).
 
+## Developers
+
+- **MALEK AHMED**
+- **AL EMRAN**
+
 ## Deploying to Vercel
 
 This project includes `vercel.json` for client-side SPA routing rewrites. Deploy directly via `vercel` or by importing this repository on Vercel with build command `npm run build` and output directory `dist`.
