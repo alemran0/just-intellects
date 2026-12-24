@@ -1,0 +1,3 @@
+{
+  "rewrites": [{ "source": "/((?!data/|odommo/|assets/).*)", "destination": "/index.html" }]
+}
